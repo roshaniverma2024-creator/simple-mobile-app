@@ -1,5 +1,5 @@
 import {createSlice, createAsyncThunk} from '@reduxjs/toolkit';
-import {PostsState, Post, Comment} from '@types/index';
+import {PostsState, Post, Comment} from '@src/types';
 import {fetchPostsAPI, searchPostsAPI, fetchCommentsAPI} from '@services/api';
 import {persistPostsState, loadPostsState} from '@services/storage';
 

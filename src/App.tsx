@@ -9,8 +9,9 @@ import DetailsScreen from '@screens/DetailsScreen';
 import SearchScreen from '@screens/SearchScreen';
 import {useAppDispatch, useAppSelector} from '@redux/hooks';
 import {initializeApp, handleAppStateChange} from '@redux/slices/appSlice';
+import {NavigationProps} from '@src/types';
 
-const Stack = createNativeStackNavigator();
+const Stack = createNativeStackNavigator<NavigationProps>();
 
 function RootNavigator() {
   const dispatch = useAppDispatch();
@@ -24,7 +25,9 @@ function RootNavigator() {
     const subscription = AppState.addEventListener(
       'change',
       (state: AppStateStatus) => {
-        dispatch(handleAppStateChange(state));
+        if (state !== 'unknown' && state !== 'extension') {
+          dispatch(handleAppStateChange(state));
+        }
       },
     );
 

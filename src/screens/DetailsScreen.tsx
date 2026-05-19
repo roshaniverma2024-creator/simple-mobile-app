@@ -12,7 +12,7 @@ import {
 import {RouteProp} from '@react-navigation/native';
 import {useAppDispatch, useAppSelector} from '@redux/hooks';
 import {fetchPostDetails} from '@redux/slices/postsSlice';
-import {Comment, NavigationProps} from '@types/index';
+import {Comment, NavigationProps} from '@src/types';
 
 type DetailsScreenRouteProp = RouteProp<NavigationProps, 'Details'>;
 

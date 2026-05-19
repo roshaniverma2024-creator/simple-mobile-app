@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import {PostsState} from '@types/index';
+import {PostsState} from '@src/types';
 
-const POSTS_STATE_KEY = '@simple_mobile_app/posts';
+const POSTS_STATE_KEY = '@simple_mobile_app/posts_v2';
 const PERSISTED_STATE_KEY = '@simple_mobile_app/state';
 
 export async function persistPostsState(state: PostsState): Promise<void> {

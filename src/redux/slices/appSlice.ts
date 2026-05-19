@@ -1,5 +1,5 @@
 import {createSlice, createAsyncThunk} from '@reduxjs/toolkit';
-import {AppState as AppStateType} from '@types/index';
+import {AppState as AppStateType} from '@src/types';
 import {loadPersistedState} from '@services/storage';
 
 export const initializeApp = createAsyncThunk(
@@ -11,7 +11,7 @@ export const initializeApp = createAsyncThunk(
 
 export const handleAppStateChange = createAsyncThunk(
   'app/handleStateChange',
-  async (state: string) => {
+  async (state: AppStateType['appState']) => {
     // Could persist data or perform cleanup when app goes to background
     return state;
   },

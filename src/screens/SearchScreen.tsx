@@ -17,7 +17,7 @@ import {
   clearSearch,
   setSelectedPost,
 } from '@redux/slices/postsSlice';
-import {Post, NavigationProps} from '@types/index';
+import {Post, NavigationProps} from '@src/types';
 
 type SearchScreenNavigationProp = NativeStackNavigationProp<
   NavigationProps,

@@ -18,7 +18,7 @@ import {
   resetPagination,
   setSelectedPost,
 } from '@redux/slices/postsSlice';
-import {Post, NavigationProps} from '@types/index';
+import {Post, NavigationProps} from '@src/types';
 
 type HomeScreenNavigationProp = NativeStackNavigationProp<NavigationProps, 'Home'>;
 

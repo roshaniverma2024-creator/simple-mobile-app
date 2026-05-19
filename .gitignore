@@ -16,6 +16,7 @@ dist
 
 # misc
 .DS_Store
+desktop.ini
 *.jks
 *.p8
 *.p12
@@ -29,7 +30,9 @@ web-build/
 
 # Android
 .gradle
-android/
+android/build/
+android/app/build/
+android/.cxx/
 .android
 
 # iOS
